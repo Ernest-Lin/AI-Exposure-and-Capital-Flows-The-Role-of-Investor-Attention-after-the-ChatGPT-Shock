@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+
+# Local document drafts and backups
+*.docx
+*.backup*.docx
+*_render_check/
+*render_check*/
+FYP_GPT_writing_outline_prompt.md
+
+# Large or proprietary WRDS/CRSP-derived data files
+processed_data/holdings_2020_2025_h3.parquet
+processed_data/panel_ctrl_h1_h2.csv
+processed_data/fundno_portno_map.csv
+
+# Binary model objects; text/CSV outputs are retained instead
+results/*.pkl
+
+# Local extraction/cache artifacts not used in the final thesis
+chapter4_assets/notebook_extracted/
+chapter4_assets/figure4_placebo_distribution.png
